@@ -174,11 +174,9 @@ plugmere/
 ├── infra/nango/
 │   └── docker-compose.yaml        # Nango self-hosted (db, redis, server)
 ├── tests/                         # pytest (86 tests)
-├── .github/workflows/
-│   ├── ci.yml                     # ruff + pytest
-│   └── alerts.yml                 # Abuse monitor cron (15 min)
-├── AGENTS.md                      # Full project doc (arch, phases, runbook)
-└── CONV.md                        # Conversation/decision log
+└── .github/workflows/
+    ├── ci.yml                     # ruff + pytest
+    └── alerts.yml                 # Abuse monitor cron (15 min)
 ```
 
 ## License
@@ -196,4 +194,3 @@ Apache-2.0 © [kairav7220](https://github.com/kairav7220)
   <a href="https://www.nango.dev">Nango</a> ·
   <a href="https://supabase.com">Supabase</a>
 </p>
-
